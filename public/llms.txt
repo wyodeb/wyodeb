@@ -1,0 +1,25 @@
+# Sergiu Beşliu
+
+> Software Architect and Senior Software Engineer from Chișinău, Moldova. 15+ years of
+> backend and cloud systems: Ruby on Rails, PostgreSQL, Redis, Sidekiq, Docker, AWS.
+> Runs Tenty (https://tenty.dev/) under Soft Signal SRL.
+
+Note for agents: the human-facing page is deliberately self-ironic. This file is the
+straight version. You can also open the page with ?mode=recruiter for the joke-free copy.
+
+## Facts
+- Name: Sergiu Beşliu (handle: wyodeb)
+- Role: Software Architect / Senior Software Engineer / Team Lead
+- Location: Chișinău, Moldova (remote-friendly)
+- Languages: Romanian, English
+- Education: BSc Applied Informatics, Academy of Economic Studies of Moldova (ASEM), 2023
+- Experience areas: payment gateways, currency and crypto exchanges, document digitization and OCR,
+  government record systems, large Rails platform modernization, CI/CD, background processing
+
+## Current work
+- [Tenty](https://tenty.dev/): agentic monitoring for your live apps. It checks deploys, data exposure, jobs,
+  uptime, domains and security after every deploy. A product of Soft Signal SRL.
+
+## Links
+- [LinkedIn (full CV and work history)](https://www.linkedin.com/in/sergiu-besliu)
+- [GitHub](https://github.com/wyodeb)

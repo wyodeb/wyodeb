@@ -1,0 +1,9 @@
+/* TEAM */
+Everything: Sergiu Beşliu
+Site: https://wyodeb.io
+From: Chișinău, Moldova
+
+/* SITE */
+Stack: React, Vite, prerendered HTML
+Tests: none (yes, really)
+Standards: HTML5, JSON-LD, llms.txt

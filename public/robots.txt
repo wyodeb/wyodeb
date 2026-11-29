@@ -1,0 +1,23 @@
+# Robots, crawlers, agents: come in. Mind the jokes.
+User-agent: *
+Allow: /
+
+# Explicitly welcome, in case you were wondering.
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://wyodeb.io/sitemap.xml

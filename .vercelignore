@@ -1,0 +1,5 @@
+# Keep local-only files out of CLI uploads
+*.pdf
+node_modules
+dist
+dist-ssr
