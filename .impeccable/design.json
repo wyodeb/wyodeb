@@ -284,7 +284,7 @@
       },
       "label": {
         "displayName": "Field Label",
-        "purpose": "Field names, glosses, captions, ticket IDs and states, tooltips, paths"
+        "purpose": "Field names, captions, ticket IDs and states, tooltips, paths"
       },
       "label-state": {
         "displayName": "State Label",
@@ -354,7 +354,7 @@
       "kind": "chip",
       "refersTo": "status-chip",
       "description": "Red hairline chip for the live incident state",
-      "html": "<span class=\"ds-state\"><span class=\"ds-pulse\"></span>În curs</span>",
+      "html": "<span class=\"ds-state\"><span class=\"ds-pulse\"></span>Ongoing</span>",
       "css": ".ds-state{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid var(--sev,#d1242c);color:var(--sev,#d1242c);font-family:var(--mono,'Martian Mono Variable',monospace);font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;line-height:1} .ds-pulse{width:8px;height:8px;background:var(--sev,#d1242c)}"
     },
     {
@@ -362,7 +362,7 @@
       "kind": "card",
       "refersTo": "meta-cell",
       "description": "Hairline field grid with mono labels, closed by the inverted action row",
-      "html": "<dl class=\"ds-meta\"><div><dt>Stare</dt><dd>Ongoing, still shipping</dd></div><div><dt>Severitate</dt><dd>SEV-2</dd></div><div><dt>Locație</dt><dd>Chișinău, Moldova</dd></div><div class=\"ds-ai\"><dt>Acțiune AI-1</dt><dd><a href=\"#\"><span>Built a robot to do the paging</span><span class=\"ds-url\">tenty.dev</span></a></dd></div></dl>",
+      "html": "<dl class=\"ds-meta\"><div><dt>Status</dt><dd>Ongoing, still shipping</dd></div><div><dt>Severity</dt><dd>SEV-2</dd></div><div><dt>Location</dt><dd>Chișinău, Moldova</dd></div><div class=\"ds-ai\"><dt>Action item AI-1</dt><dd><a href=\"#\"><span>Built a robot to do the paging</span><span class=\"ds-url\">tenty.dev</span></a></dd></div></dl>",
       "css": ".ds-meta{display:grid;grid-template-columns:repeat(3,1fr);margin:0;border-top:1px solid var(--rule-strong,#0e0f11);border-left:1px solid var(--rule,#e2e4e7);font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);color:var(--ink,#0e0f11)} .ds-meta>div{padding:14px 16px 16px;border-right:1px solid var(--rule,#e2e4e7);border-bottom:1px solid var(--rule,#e2e4e7)} .ds-meta dt{font-family:var(--mono,'Martian Mono Variable',monospace);font-size:11px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink-2,#585d65);margin-bottom:6px} .ds-meta dd{margin:0;font-size:17px;line-height:1.35} .ds-meta .ds-ai{grid-column:1/-1;padding:0;background:var(--ink,#0e0f11);color:var(--paper,#fff);border-right-color:var(--ink,#0e0f11)} .ds-meta .ds-ai dt{color:var(--paper,#fff);opacity:.72;padding:16px 20px 0;margin:0} .ds-ai a{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;padding:6px 20px 18px;color:inherit;text-decoration:none;font-size:24px;font-weight:650;letter-spacing:-.02em} .ds-url{font-family:var(--mono,'Martian Mono Variable',monospace);font-size:13px;font-weight:500;letter-spacing:0} .ds-ai a:hover .ds-url,.ds-ai a:focus-visible .ds-url{text-decoration:underline;text-underline-offset:4px} .ds-ai a:focus-visible{outline:2px solid var(--paper,#fff);outline-offset:-6px}"
     },
     {
@@ -377,7 +377,7 @@
       "name": "Ticket Row",
       "kind": "custom",
       "description": "Action-item row with mono ID and state around the ticket body",
-      "html": "<ol class=\"ds-tickets\"><li><span class=\"ds-tid\">AI-1</span><div><h3>Tenty</h3><p class=\"ds-ttag\">Agentic monitoring for your live apps</p></div><span class=\"ds-tstate\">Activ</span></li></ol>",
+      "html": "<ol class=\"ds-tickets\"><li><span class=\"ds-tid\">AI-1</span><div><h3>Tenty</h3><p class=\"ds-ttag\">Agentic monitoring for your live apps</p></div><span class=\"ds-tstate\">Active</span></li></ol>",
       "css": ".ds-tickets{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule-strong,#0e0f11);font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);color:var(--ink,#0e0f11)} .ds-tickets>li{display:grid;grid-template-columns:56px 1fr auto;gap:16px;padding:20px 0 8px;border-bottom:1px solid var(--rule,#e2e4e7)} .ds-tid,.ds-tstate{padding-top:4px;font-family:var(--mono,'Martian Mono Variable',monospace);font-size:11px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink-2,#585d65)} .ds-tstate{color:var(--ink,#0e0f11)} .ds-tickets h3{margin:0;font-size:40px;font-weight:750;letter-spacing:-.035em;line-height:1} .ds-ttag{color:var(--ink-2,#585d65);margin:6px 0 18px}"
     },
     {
@@ -385,13 +385,13 @@
       "kind": "nav",
       "refersTo": "docbar",
       "description": "Sticky header with handle, mono breadcrumb and revision stamp",
-      "html": "<header class=\"ds-docbar\"><a class=\"ds-mark\" href=\"#\">wyodeb</a><span class=\"ds-crumb\">Postmortem / INC-2006 / <span class=\"ds-rev\">rev 1 · cu glume</span></span><span></span></header>",
+      "html": "<header class=\"ds-docbar\"><a class=\"ds-mark\" href=\"#\">wyodeb</a><span class=\"ds-crumb\">Incident report / INC-2006 / <span class=\"ds-rev\">v1.0.0-dev</span></span><span></span></header>",
       "css": ".ds-docbar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;height:56px;background:var(--paper,#fff);color:var(--ink,#0e0f11);border-bottom:1px solid var(--rule-strong,#0e0f11);font-family:var(--mono,'Martian Mono Variable',monospace);font-size:12px;letter-spacing:.02em} .ds-mark{font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);font-weight:700;font-size:13px;letter-spacing:-.02em;color:inherit;text-decoration:none} .ds-mark:focus-visible{outline:2px solid var(--sev,#d1242c);outline-offset:3px} .ds-crumb{color:var(--ink-2,#585d65)} .ds-rev{color:var(--ink,#0e0f11);animation:ds-reissue .5s steps(1) 1} @keyframes ds-reissue{0%,50%{background:var(--ink,#0e0f11);color:var(--paper,#fff)}}"
     }
   ],
   "narrative": {
     "northStar": "The Postmortem",
-    "overview": "The whole site is one filed incident document. White ground, black ink, hairline tables and a strict field grammar: every block reads as a field of a blameless postmortem, labelled in Romanian with an English gloss beneath. The incident ID is the loudest object on the page, set in mono at poster scale, and everything under it is dense, tabular and quiet\n\nColour is reserved for status. Red marks severity and the live ongoing state, amber marks management years, green marks engineering years, and pale grey marks years with no data. Anything outside that semantic job stays ink or paper. Depth comes from rules and inversion (a solid ink row for the primary action) with square corners throughout\n\nThe dark scheme is a deliberate carry-over from the previous site and follows the system preference. It keeps the same roles with lifted status hues so the document reads identically at night",
+    "overview": "The whole site is one filed incident document. White ground, black ink, hairline tables and a strict field grammar: every block reads as a field of a blameless incident report. The incident ID is the loudest object on the page, set in mono at poster scale, and everything under it is dense, tabular and quiet\n\nColour is reserved for status. Red marks severity and the live ongoing state, amber marks management years, green marks engineering years, and pale grey marks years with no data. Anything outside that semantic job stays ink or paper. Depth comes from rules and inversion (a solid ink row for the primary action) with square corners throughout\n\nThe dark scheme is a deliberate carry-over from the previous site and follows the system preference. It keeps the same roles with lifted status hues so the document reads identically at night",
     "keyCharacteristics": [
       "A document, read top to bottom: header, metadata table, uptime strip, then numbered sections",
       "Mono for IDs, timestamps, field labels and paths; grotesk for every sentence",
@@ -416,8 +416,8 @@
         "section": "typography"
       },
       {
-        "name": "The Loud ID Rule",
-        "body": "The incident ID outranks the name. Nothing else on a surface is set larger",
+        "name": "The Quiet ID Rule",
+        "body": "The incident ID is a small reference beside the name. The name stays the loudest thing on the page",
         "section": "typography"
       },
       {
@@ -427,7 +427,7 @@
       }
     ],
     "dos": [
-      "Do open every section with an ink rule and a Romanian field name with its English gloss in the margin",
+      "Do open every section with an ink rule and an English field name in the margin",
       "Do keep colour to the four status roles (sev, mgmt, eng, void) and pair each with a label, legend or tooltip",
       "Do set IDs, timestamps, field names and paths in Martian Mono at 11 to 13px with tabular numerals",
       "Do mark the single primary destination with an ink inversion",

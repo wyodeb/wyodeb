@@ -21,15 +21,14 @@ colors:
   eng-dark: "#3fcd7c"
   void-dark: "#33373d"
 typography:
-  display:
+  incident-id:
     fontFamily: "Martian Mono Variable, ui-monospace, Menlo, monospace"
-    fontSize: "clamp(52px, 17vw, 186px)"
+    fontSize: "clamp(14px, 1.4vw, 17px)"
     fontWeight: 400
-    lineHeight: 0.9
-    letterSpacing: "-0.04em"
+    letterSpacing: "0"
   headline:
     fontFamily: "Schibsted Grotesk Variable, Helvetica Neue, Arial, sans-serif"
-    fontSize: "clamp(30px, 4.6vw, 52px)"
+    fontSize: "clamp(44px, 8vw, 6rem)"
     fontWeight: 750
     lineHeight: 1
     letterSpacing: "-0.035em"
@@ -118,7 +117,7 @@ components:
 
 **Creative North Star: "The Postmortem"**
 
-The whole site is one filed incident document. White ground, black ink, hairline tables and a strict field grammar: every block reads as a field of a blameless postmortem, labelled in Romanian with an English gloss beneath. The incident ID is the loudest object on the page, set in mono at poster scale, and everything under it is dense, tabular and quiet
+The whole site is one filed incident document. White ground, black ink, hairline tables and a strict field grammar: every block reads as a field of a blameless incident report. The incident ID is the loudest object on the page, set in mono at poster scale, and everything under it is dense, tabular and quiet
 
 Colour is reserved for status. Red marks severity and the live ongoing state, amber marks management years, green marks engineering years, and pale grey marks years with no data. Anything outside that semantic job stays ink or paper. Depth comes from rules and inversion (a solid ink row for the primary action) with square corners throughout
 
@@ -136,7 +135,7 @@ The dark scheme is a deliberate carry-over from the previous site and follows th
 A monochrome document palette with three status hues that only appear when they encode state
 
 ### Primary
-- **Severity Red** (sev): the live "În curs" state chip and its square pulse, the current-year bar in the uptime strip, the "acum" timeline node, the focus outline and the text caret. Red means ongoing or severe and nothing else
+- **Severity Red** (sev): the live "Ongoing" state chip and its square pulse, the current-year bar in the uptime strip, the "now" timeline node, the focus outline and the text caret. Red means ongoing or severe and nothing else
 
 ### Secondary
 - **Management Amber** (mgmt): uptime bars, legend keys and timeline nodes for the project-management years (2006 to 2010)
@@ -145,7 +144,7 @@ A monochrome document palette with three status hues that only appear when they 
 ### Neutral
 - **Document White** (paper): page ground, docbar ground, inverted text on ink rows and buttons
 - **Report Ink** (ink): all primary text, the primary action row, the primary button, tooltips, selection highlight
-- **Annotation Grey** (ink-2): field labels, glosses, captions, secondary copy, resting link underlines
+- **Annotation Grey** (ink-2): field labels, captions, secondary copy, resting link underlines
 - **Hairline** (rule): table cell borders, row dividers, toggle border at rest
 - **Section Rule** (rule-strong): the heavier top rule that opens each section, the metadata table and the ticket list, plus the docbar underline and the timeline spine. Equals ink
 - **No-Data Grey** (void): uptime bars and legend key for the years without data (2011 to 2012), default timeline node
@@ -166,23 +165,23 @@ Each neutral and status token has a `-dark` twin in the frontmatter, applied und
 **Character:** A sturdy newsroom grotesk speaks every sentence while a wide technical mono stamps the record: IDs, timestamps, field names, file paths. All numerals are tabular
 
 ### Hierarchy
-- **Display** (400, clamp 52 to 186px, 0.9): the incident ID only, set on one line across the full width with a slight negative indent for optical alignment
-- **Headline** (750, clamp 30 to 52px, 1): the incident title, the person's name
+- **Headline** (750, clamp 44px to 6rem, 0.95): the incident title, the person's name, the largest text on the page
+- **Incident ID** (mono 400, clamp 14 to 17px, grey): sits quietly beside the name on its baseline, before the status chip
 - **Title** (700, clamp 28 to 40px, 1.08): section headings, balanced wrapping
 - **Title, ticket** (750, clamp 32 to 44px, 1): action-item names inside the ticket list
 - **Lead** (400, clamp 20 to 28px, 1.25): the summary field, held to 40ch. The action row uses the same scale at 650
 - **Body** (400, 18px, 1.55; 17px under 480px): prose, held to 68ch. Contact links step up to 24px at 650
-- **Label** (mono 400, 11px, 0.02em): field names (uppercase inside tables), section field names, glosses, captions, ticket IDs and states, tooltips, file paths
+- **Label** (mono 400, 11px, 0.02em): field names (uppercase inside tables), section field names, captions, ticket IDs and states, tooltips, file paths
 - **Label, state** (mono 500, 12px, 0.06em, uppercase): the status chip
 
 ### Named Rules
 **The Mono Is Record Rule.** Mono is for IDs, timestamps, field labels and paths. Sentences, headings and links are always set in the grotesk
 
-**The Loud ID Rule.** The incident ID outranks the name. Nothing else on a surface is set larger
+**The Quiet ID Rule.** The incident ID is a small reference beside the name. The name stays the loudest thing on the page
 
 ## Layout
 
-A single centred column (max 1120px) with fluid gutters (clamp 16 to 48px). Under the sticky 56px docbar, the incident header stacks ID, title row, metadata table and uptime strip. Every following section is a two-column field: a sticky margin column (minmax 150px, 1fr) holding the Romanian field name and English gloss, and a body column (3fr) holding the heading and content, separated by a 40px gap
+A single centred column (max 1120px) with fluid gutters (clamp 16 to 48px). Under the sticky 56px docbar, the incident header stacks ID, title row, metadata table and uptime strip. Every following section is a two-column field: a sticky margin column (minmax 150px, 1fr) holding the English field name, and a body column (3fr) holding the heading and content, separated by a 40px gap
 
 Vertical rhythm runs on 8, 16, 24, 40 and 72px. Sections open with a section rule and carry 40px above and 72px below; tables use 14 to 20px cell padding. The metadata table is a three-column grid whose summary and action rows span full width
 
@@ -231,7 +230,7 @@ Every corner is square (0px), including buttons, the status chip, the toggle che
 ## Do's and Don'ts
 
 ### Do:
-- **Do** open every section with an ink rule and a Romanian field name with its English gloss in the margin
+- **Do** open every section with an ink rule and an English field name in the margin
 - **Do** keep colour to the four status roles (sev, mgmt, eng, void) and pair each with a label, legend or tooltip
 - **Do** set IDs, timestamps, field names and paths in Martian Mono at 11 to 13px with tabular numerals
 - **Do** mark the single primary destination with an ink inversion

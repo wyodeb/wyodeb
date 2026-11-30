@@ -52,7 +52,7 @@ p { margin: 0 0 1em; }
 a:hover .arrow { transform: translate(2px, -2px); }
 
 /* Mono is for IDs, timestamps, field labels and paths only */
-.docbar, .inc-id, .meta dt, .factors dt, .gloss, .secname, figcaption, .files, .t-id, .t-state, time, .ai-url, .bar::after {
+.docbar, .inc-id, .meta dt, .factors dt, .secname, figcaption, .files, .t-id, .t-state, time, .ai-url, .bar::after {
   font-family: var(--mono); font-size: 11px; letter-spacing: 0.02em;
 }
 
@@ -81,16 +81,13 @@ a:hover .arrow { transform: translate(2px, -2px); }
   border: solid var(--paper); border-width: 0 2px 2px 0; transform: rotate(45deg);
 }
 
-/* Incident header: the ID is the loudest thing on the page */
-.incident { padding: clamp(40px, 7vw, 80px) 0 56px; }
-.inc-id {
-  margin: 0 0 8px -0.06em;
-  font-size: clamp(52px, 17vw, 186px); font-weight: 400; line-height: .9; letter-spacing: -0.04em;
-  white-space: nowrap;
-}
-.title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 40px; }
-h1 { margin: 0; font-size: clamp(30px, 4.6vw, 52px); line-height: 1; font-weight: 750; letter-spacing: -0.035em; }
+/* Incident header */
+.incident { padding: clamp(48px, 8vw, 96px) 0 56px; }
+.title-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 40px; }
+h1 { margin: 0; font-size: clamp(44px, 8vw, 6rem); line-height: .95; font-weight: 750; letter-spacing: -0.04em; }
+.inc-id { font-size: clamp(14px, 1.4vw, 17px); color: var(--ink-2); letter-spacing: 0; }
 .state {
+  align-self: center;
   display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px;
   border: 1px solid var(--sev); color: var(--sev);
   font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1;
@@ -143,13 +140,12 @@ figcaption { display: flex; justify-content: space-between; align-items: center;
 .k.eng { background: var(--eng); }
 .k.now { background: var(--sev); }
 
-/* Document sections: Romanian field name in the margin, heading in the body */
+/* Document sections: field name in the margin, heading in the body */
 .sec {
   display: grid; grid-template-columns: var(--label-col) minmax(0, 3fr); gap: 0 40px;
   padding: 40px 0 72px; border-top: 1px solid var(--rule-strong);
 }
-.secname { margin: 10px 0 0; font-size: 13px; font-weight: 500; color: var(--ink); align-self: start; position: sticky; top: 80px; }
-.gloss { display: block; margin-top: 4px; color: var(--ink-2); }
+.secname { margin: 10px 0 0; font-size: 13px; font-weight: 500; letter-spacing: 0.02em; line-height: 1.4; color: var(--ink); align-self: start; position: sticky; top: 80px; }
 .body { max-width: 68ch; }
 .sec h2 {
   font-size: clamp(28px, 3.6vw, 40px); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em;
@@ -212,8 +208,6 @@ figcaption { display: flex; justify-content: space-between; align-items: center;
   .sec h2 { order: 1; margin-bottom: 8px; }
   .secname { order: 2; position: static; margin: 0 0 24px; display: flex; gap: 8px; color: var(--ink-2); }
   .sec .body > :not(h2) { order: 3; }
-  .gloss { margin-top: 0; }
-  .gloss::before { content: "· "; }
   :root { --bar-h: 44px; }
   .uptime ol { gap: 2px; }
   figcaption { display: grid; grid-template-columns: 1fr 1fr; row-gap: 10px; }
@@ -243,3 +237,6 @@ figcaption { display: flex; justify-content: space-between; align-items: center;
   a[href^="http"]::after { content: " (" attr(href) ")"; font-family: var(--mono); font-size: 10px; color: var(--ink-2); }
   .meta .ai a::after { content: none; }
 }
+/* A section whose field name is its only heading keeps the label size */
+.sec h2.secname { font-size: 13px; font-weight: 500; letter-spacing: 0.02em; line-height: 1.4; margin: 10px 0 0; text-wrap: initial; }
+@media (max-width: 760px) { .sec h2.secname { margin: 0 0 16px; color: var(--ink); } }

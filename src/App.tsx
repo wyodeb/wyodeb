@@ -26,14 +26,12 @@ function Arrow() {
   );
 }
 
-function Section(props: { id: string; ro: string; en: string; title: string; className?: string; children: ReactNode }) {
+function Section(props: { id: string; label: string; title?: string; className?: string; children: ReactNode }) {
   return (
     <section className={`sec ${props.className ?? ""}`} aria-labelledby={props.id}>
-      <p className="secname">
-        {props.ro} <span className="gloss" lang="en">{props.en}</span>
-      </p>
+      {props.title ? <p className="secname">{props.label}</p> : <h2 className="secname" id={props.id}>{props.label}</h2>}
       <div className="body">
-        <h2 id={props.id}>{props.title}</h2>
+        {props.title && <h2 id={props.id}>{props.title}</h2>}
         {props.children}
       </div>
     </section>
@@ -62,7 +60,7 @@ export default function App() {
       <header className="docbar">
         <a href="/" className="mark">wyodeb</a>
         <span className="crumb">
-          Postmortem / INC-{c.CAREER_START} / <span className="rev" key={String(serious)}>{serious ? "rev 2 · oficială" : "rev 1 · cu glume"}</span>
+          Incident report / INC-{c.CAREER_START} / <span className="rev" key={String(serious)}>{serious ? "v1.0.0" : "v1.0.0-dev"}</span>
         </span>
         <button
           className="toggle"
@@ -77,25 +75,25 @@ export default function App() {
 
       <main>
         <section className="incident" aria-labelledby="name">
-          <p className="inc-id">INC-{c.CAREER_START}</p>
           <div className="title-row">
             <h1 id="name">Sergiu Beşliu</h1>
-            <span className="state"><span className="pulse" aria-hidden="true" />În curs</span>
+            <span className="inc-id">INC-{c.CAREER_START}</span>
+            <span className="state"><span className="pulse" aria-hidden="true" />Ongoing</span>
           </div>
 
           <dl className="meta">
             <div className="summary">
-              <dt>Rezumat</dt>
+              <dt>Summary</dt>
               <dd>{say(c.hero)}</dd>
             </div>
-            <div><dt>Stare</dt><dd>{say(c.doc.status)}</dd></div>
-            <div><dt>Severitate</dt><dd>{say(c.doc.severity)}</dd></div>
-            <div><dt>Durată</dt><dd><span className="num">{years}</span> years since {c.CAREER_START}</dd></div>
-            <div><dt>Rol</dt><dd>{say(c.doc.role)}</dd></div>
-            <div><dt>Locație</dt><dd>Chișinău, Moldova</dd></div>
-            <div><dt>Versiune</dt><dd>{say(c.doc.version)}</dd></div>
+            <div><dt>Status</dt><dd>{say(c.doc.status)}</dd></div>
+            <div><dt>Severity</dt><dd>{say(c.doc.severity)}</dd></div>
+            <div><dt>Duration</dt><dd><span className="num">{years}</span> years since {c.CAREER_START}</dd></div>
+            <div><dt>Role</dt><dd>{say(c.doc.role)}</dd></div>
+            <div><dt>Location</dt><dd>Chișinău, Moldova</dd></div>
+            <div><dt>Version</dt><dd>{say(c.doc.version)}</dd></div>
             <div className="ai">
-              <dt>Acțiune AI-1</dt>
+              <dt>Action item AI-1</dt>
               <dd>
                 <a href={c.LINKS.tenty} target="_blank" rel="noopener">
                   <span>{say(c.doc.action)}</span>
@@ -126,20 +124,20 @@ export default function App() {
               <span className="legend">
                 <span className="li"><span className="k pm" />management</span>
                 <span className="li"><span className="k eng" />engineering</span>
-                <span className="li"><span className="k none" />fără date</span>
-                <span className="li"><span className="k now" />acum</span>
+                <span className="li"><span className="k none" />no data</span>
+                <span className="li"><span className="k now" />now</span>
               </span>
               <span className="axis">{year}</span>
             </figcaption>
           </figure>
         </section>
 
-        <Section id="impact-h" ro="Impact" en="what it touched" title={say(c.doc.impact)}>
+        <Section id="impact-h" label="Impact">
           <p>{say(c.seenCode)}</p>
           <p className="muted">{say(c.seenCodeCoda)}</p>
         </Section>
 
-        <Section id="factors-h" ro="Factori" en="contributing" title={say(c.doc.factors)}>
+        <Section id="factors-h" label="Contributing factors" title={say(c.doc.factors)}>
           <dl className="factors">
             {factors.map((t) => (
               <div key={t.tag}>
@@ -150,16 +148,16 @@ export default function App() {
           </dl>
         </Section>
 
-        <Section id="timeline-h" ro="Cronologie" en="timeline" title={say(c.doc.timeline)}>
+        <Section id="timeline-h" label="Timeline" title={say(c.doc.timeline)}>
           <ol className="timeline">
             <li className="pm"><time dateTime="2006">2006</time><p>{say(byTag("origins"))}</p></li>
             <li className="eng"><time dateTime="2013">2013</time><p>{say(c.doc.engineering)}</p></li>
             <li className="eng"><time dateTime="2023">2023</time><p>{say(byTag("education"))}</p></li>
-            <li className="now"><time dateTime={String(year)}>acum</time><p>{say(c.tentyIntro)}</p></li>
+            <li className="now"><time dateTime={String(year)}>now</time><p>{say(c.tentyIntro)}</p></li>
           </ol>
         </Section>
 
-        <Section id="actions-h" ro="Acțiuni" en="action items" title={say(c.doc.actions)}>
+        <Section id="actions-h" label="Action items" title={say(c.doc.actions)}>
           <ol className="tickets">
             <li>
               <span className="t-id">AI-1</span>
@@ -172,7 +170,7 @@ export default function App() {
                 </a>
                 <p className="muted small">{say(c.softSignal)}</p>
               </div>
-              <span className="t-state">Activ</span>
+              <span className="t-state">Active</span>
             </li>
             <li>
               <span className="t-id">AI-2</span>
@@ -182,12 +180,12 @@ export default function App() {
                   Read the serious version on LinkedIn <Arrow />
                 </a>
               </div>
-              <span className="t-state">Deschis</span>
+              <span className="t-state">Open</span>
             </li>
           </ol>
         </Section>
 
-        <Section id="contact-h" ro="Escaladare" en="escalation" title={say(c.doc.escalation)}>
+        <Section id="contact-h" label="Escalation" title={say(c.doc.escalation)}>
           <ul className="contacts">
             <li><a href={c.LINKS.linkedin} rel="me noopener" target="_blank">LinkedIn</a><span>{serious ? "Full CV" : "where my CV wears a tie"}</span></li>
             <li><a href={c.LINKS.github} rel="me noopener" target="_blank">GitHub</a><span>{serious ? "Code" : "proof, with commit messages I regret"}</span></li>
@@ -197,7 +195,7 @@ export default function App() {
         </Section>
 
         {!serious && (
-          <Section id="robots-h" ro="Anexa A" en="for machines" title="Note to machines" className="appendix">
+          <Section id="robots-h" label="Appendix A" title="Note to machines" className="appendix">
             <p>{say(c.robotNote)}</p>
             <p className="files">
               <a href="/llms.txt">/llms.txt</a>
@@ -211,7 +209,7 @@ export default function App() {
 
       <footer className="foot">
         <p>{say(c.footer)}</p>
-        <p>© {year} Sergiu Beşliu · a blameless postmortem</p>
+        <p>© {year} Sergiu Beşliu · a blameless incident report</p>
       </footer>
     </div>
   );

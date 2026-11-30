@@ -92,14 +92,13 @@ export const footer: Line = {
   serious: "Built with React and Vite",
 };
 
-// Postmortem frame. Section names are Romanian with an English gloss
+// Postmortem frame
 export const doc = {
   status: { joke: "Ongoing, still shipping", serious: "Active" } as Line,
   severity: { joke: "SEV-2, emotionally attached to Rails", serious: "Senior, 15+ years" } as Line,
   role: { joke: "Draws the boxes, builds the insides", serious: "Software Architect · Senior Software Engineer" } as Line,
   action: { joke: "Built a robot to do the paging", serious: "Tenty, agentic monitoring for your live apps" } as Line,
-  version: { joke: "cu glume · with jokes", serious: "oficială · formal" } as Line,
-  impact: { joke: "Yes, I have seen code", serious: "Experience" } as Line,
+  version: { joke: "v1.0.0-dev", serious: "v1.0.0" } as Line,
   factors: { joke: "Things that made it better, measurably", serious: "Selected results" } as Line,
   timeline: { joke: "How we got here", serious: "Career" } as Line,
   engineering: {

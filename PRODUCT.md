@@ -18,7 +18,7 @@ The personal site of Sergiu Beşliu (wyodeb), a Software Architect from Chișin�
 
 ## Positioning
 
-A senior engineer who has carried real production weight (payments, exchanges, state records, OCR, a zero-downtime Rails modernization) and now builds the robot that checks deploys that "passed". Self-ironic in tone, factual underneath. The Moldovan origin is part of who he is
+A senior engineer who has carried real production weight (payments, exchanges, state records, OCR, a zero-downtime Rails modernization) and now builds the robot that checks deploys that "passed". Self-ironic in tone, factual underneath. Based in Chișinău, Moldova
 
 ## Operating Context
 
@@ -35,7 +35,7 @@ One prerendered page served from Vercel. Visitors read it once, usually on a lap
 ## Brand Commitments
 
 - The `wyodeb` handle is the brand mark
-- Moldova is part of the identity, beyond a location line
+- Moldova is where he is from and shows as the location; the site is English only (user decision, 2026-11-30)
 - Voice: dry, self-deprecating, every joke paired with a serious twin
 - Copy rules: no "X, never Y" contrasts; the last phrase of a text block never ends with a period
 
