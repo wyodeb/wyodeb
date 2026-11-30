@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T12:15:54.104556+00:00",
+  "title": "Design System: wyodeb",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Document White",
+        "tonalRamp": [
+          "oklch(15% 0.002 260)",
+          "oklch(25% 0.002 260)",
+          "oklch(36% 0.003 260)",
+          "oklch(48% 0.004 260)",
+          "oklch(60% 0.004 260)",
+          "oklch(72% 0.003 260)",
+          "oklch(84% 0.002 260)",
+          "oklch(95% 0.002 260)"
+        ]
+      },
+      "paper-dark": {
+        "role": "neutral",
+        "displayName": "Document White (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.002 260)",
+          "oklch(25% 0.002 260)",
+          "oklch(36% 0.003 260)",
+          "oklch(48% 0.004 260)",
+          "oklch(60% 0.004 260)",
+          "oklch(72% 0.003 260)",
+          "oklch(84% 0.002 260)",
+          "oklch(95% 0.002 260)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Report Ink",
+        "tonalRamp": [
+          "oklch(15% 0.003 260)",
+          "oklch(25% 0.005 260)",
+          "oklch(36% 0.006 260)",
+          "oklch(48% 0.007 260)",
+          "oklch(60% 0.007 260)",
+          "oklch(72% 0.006 260)",
+          "oklch(84% 0.005 260)",
+          "oklch(95% 0.003 260)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Report Ink (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.003 260)",
+          "oklch(25% 0.005 260)",
+          "oklch(36% 0.006 260)",
+          "oklch(48% 0.007 260)",
+          "oklch(60% 0.007 260)",
+          "oklch(72% 0.006 260)",
+          "oklch(84% 0.005 260)",
+          "oklch(95% 0.003 260)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Annotation Grey",
+        "tonalRamp": [
+          "oklch(15% 0.006 260)",
+          "oklch(25% 0.008 260)",
+          "oklch(36% 0.011 260)",
+          "oklch(48% 0.013 260)",
+          "oklch(60% 0.014 260)",
+          "oklch(72% 0.011 260)",
+          "oklch(84% 0.009 260)",
+          "oklch(95% 0.006 260)"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Annotation Grey (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.006 260)",
+          "oklch(25% 0.008 260)",
+          "oklch(36% 0.011 260)",
+          "oklch(48% 0.013 260)",
+          "oklch(60% 0.014 260)",
+          "oklch(72% 0.011 260)",
+          "oklch(84% 0.009 260)",
+          "oklch(95% 0.006 260)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "oklch(15% 0.002 260)",
+          "oklch(25% 0.003 260)",
+          "oklch(36% 0.004 260)",
+          "oklch(48% 0.004 260)",
+          "oklch(60% 0.005 260)",
+          "oklch(72% 0.004 260)",
+          "oklch(84% 0.003 260)",
+          "oklch(95% 0.002 260)"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.002 260)",
+          "oklch(25% 0.003 260)",
+          "oklch(36% 0.004 260)",
+          "oklch(48% 0.004 260)",
+          "oklch(60% 0.005 260)",
+          "oklch(72% 0.004 260)",
+          "oklch(84% 0.003 260)",
+          "oklch(95% 0.002 260)"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Section Rule",
+        "tonalRamp": [
+          "oklch(15% 0.003 260)",
+          "oklch(25% 0.005 260)",
+          "oklch(36% 0.006 260)",
+          "oklch(48% 0.007 260)",
+          "oklch(60% 0.007 260)",
+          "oklch(72% 0.006 260)",
+          "oklch(84% 0.005 260)",
+          "oklch(95% 0.003 260)"
+        ]
+      },
+      "rule-strong-dark": {
+        "role": "neutral",
+        "displayName": "Section Rule (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.003 260)",
+          "oklch(25% 0.005 260)",
+          "oklch(36% 0.006 260)",
+          "oklch(48% 0.007 260)",
+          "oklch(60% 0.007 260)",
+          "oklch(72% 0.006 260)",
+          "oklch(84% 0.005 260)",
+          "oklch(95% 0.003 260)"
+        ]
+      },
+      "sev": {
+        "role": "primary",
+        "displayName": "Severity Red",
+        "tonalRamp": [
+          "oklch(15% 0.084 25)",
+          "oklch(25% 0.113 25)",
+          "oklch(36% 0.145 25)",
+          "oklch(48% 0.180 25)",
+          "oklch(60% 0.185 25)",
+          "oklch(72% 0.151 25)",
+          "oklch(84% 0.116 25)",
+          "oklch(95% 0.084 25)"
+        ]
+      },
+      "sev-dark": {
+        "role": "primary",
+        "displayName": "Severity Red (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.084 25)",
+          "oklch(25% 0.113 25)",
+          "oklch(36% 0.145 25)",
+          "oklch(48% 0.180 25)",
+          "oklch(60% 0.185 25)",
+          "oklch(72% 0.151 25)",
+          "oklch(84% 0.116 25)",
+          "oklch(95% 0.084 25)"
+        ]
+      },
+      "mgmt": {
+        "role": "secondary",
+        "displayName": "Management Amber",
+        "tonalRamp": [
+          "oklch(15% 0.071 75)",
+          "oklch(25% 0.096 75)",
+          "oklch(36% 0.123 75)",
+          "oklch(48% 0.153 75)",
+          "oklch(60% 0.158 75)",
+          "oklch(72% 0.128 75)",
+          "oklch(84% 0.098 75)",
+          "oklch(95% 0.071 75)"
+        ]
+      },
+      "mgmt-dark": {
+        "role": "secondary",
+        "displayName": "Management Amber (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.071 75)",
+          "oklch(25% 0.096 75)",
+          "oklch(36% 0.123 75)",
+          "oklch(48% 0.153 75)",
+          "oklch(60% 0.158 75)",
+          "oklch(72% 0.128 75)",
+          "oklch(84% 0.098 75)",
+          "oklch(95% 0.071 75)"
+        ]
+      },
+      "eng": {
+        "role": "secondary",
+        "displayName": "Engineering Green",
+        "tonalRamp": [
+          "oklch(15% 0.063 150)",
+          "oklch(25% 0.085 150)",
+          "oklch(36% 0.109 150)",
+          "oklch(48% 0.135 150)",
+          "oklch(60% 0.139 150)",
+          "oklch(72% 0.113 150)",
+          "oklch(84% 0.087 150)",
+          "oklch(95% 0.063 150)"
+        ]
+      },
+      "eng-dark": {
+        "role": "secondary",
+        "displayName": "Engineering Green (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.063 150)",
+          "oklch(25% 0.085 150)",
+          "oklch(36% 0.109 150)",
+          "oklch(48% 0.135 150)",
+          "oklch(60% 0.139 150)",
+          "oklch(72% 0.113 150)",
+          "oklch(84% 0.087 150)",
+          "oklch(95% 0.063 150)"
+        ]
+      },
+      "void": {
+        "role": "neutral",
+        "displayName": "No-Data Grey",
+        "tonalRamp": [
+          "oklch(15% 0.003 260)",
+          "oklch(25% 0.005 260)",
+          "oklch(36% 0.006 260)",
+          "oklch(48% 0.007 260)",
+          "oklch(60% 0.007 260)",
+          "oklch(72% 0.006 260)",
+          "oklch(84% 0.005 260)",
+          "oklch(95% 0.003 260)"
+        ]
+      },
+      "void-dark": {
+        "role": "neutral",
+        "displayName": "No-Data Grey (dark scheme)",
+        "tonalRamp": [
+          "oklch(15% 0.003 260)",
+          "oklch(25% 0.005 260)",
+          "oklch(36% 0.006 260)",
+          "oklch(48% 0.007 260)",
+          "oklch(60% 0.007 260)",
+          "oklch(72% 0.006 260)",
+          "oklch(84% 0.005 260)",
+          "oklch(95% 0.003 260)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Incident ID",
+        "purpose": "The incident ID only, one line across the full width"
+      },
+      "headline": {
+        "displayName": "Incident Title",
+        "purpose": "The person's name as the incident title"
+      },
+      "title": {
+        "displayName": "Section Heading",
+        "purpose": "Section headings, balanced wrapping"
+      },
+      "title-ticket": {
+        "displayName": "Ticket Title",
+        "purpose": "Action-item names in the ticket list"
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Summary field and action row, held to 40ch"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose, held to 68ch; 17px under 480px"
+      },
+      "label": {
+        "displayName": "Field Label",
+        "purpose": "Field names, glosses, captions, ticket IDs and states, tooltips, paths"
+      },
+      "label-state": {
+        "displayName": "State Label",
+        "purpose": "The status chip"
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Uptime bar rise and arrow nudge"
+      },
+      {
+        "name": "bar-rise",
+        "value": "0.7s, 28ms stagger per bar, from scaleY(.12)",
+        "purpose": "The one load animation: bars fill left to right once"
+      },
+      {
+        "name": "reissue",
+        "value": "0.5s steps(1), single ink flash",
+        "purpose": "Revision stamp change when Recruiter mode toggles"
+      },
+      {
+        "name": "arrow-nudge",
+        "value": "0.2s, translate(2px, -2px)",
+        "purpose": "Outbound arrow on link hover"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "760px"
+      },
+      {
+        "name": "phone",
+        "value": "480px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid ink action for the single primary destination",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Open tenty.dev <svg class=\"ds-arrow\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 13 13 3M6 3h7v7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-arrow{width:.8em;height:.8em;vertical-align:-0.05em;margin-left:.35em;transition:transform .2s cubic-bezier(.16,1,.3,1)} .ds-btn-primary{display:inline-flex;align-items:center;padding:14px 20px;background:var(--ink,#0e0f11);color:var(--paper,#fff);text-decoration:none;font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);font-size:15px;font-weight:600;border-radius:0} .ds-btn-primary:hover{text-decoration:underline;text-decoration-color:var(--paper,#fff);text-underline-offset:4px} .ds-btn-primary:hover .ds-arrow{transform:translate(2px,-2px)} .ds-btn-primary:focus-visible{outline:2px solid var(--sev,#d1242c);outline-offset:3px}"
+    },
+    {
+      "name": "Recruiter Toggle",
+      "kind": "button",
+      "refersTo": "button-toggle",
+      "description": "Hairline toggle with a square checkbox that swaps the document version",
+      "html": "<button class=\"ds-toggle\" aria-pressed=\"true\"><span class=\"ds-box\"></span>Recruiter mode</button>",
+      "css": ".ds-toggle{display:inline-flex;align-items:center;gap:10px;height:34px;padding:0 12px;font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);font-size:14px;font-weight:500;color:var(--ink,#0e0f11);background:none;border:1px solid var(--rule,#e2e4e7);border-radius:0;cursor:pointer} .ds-toggle:hover{border-color:var(--ink,#0e0f11)} .ds-toggle:focus-visible{outline:2px solid var(--sev,#d1242c);outline-offset:3px} .ds-box{width:14px;height:14px;border:1.5px solid var(--ink,#0e0f11);position:relative} .ds-toggle[aria-pressed=true] .ds-box{background:var(--ink,#0e0f11)} .ds-toggle[aria-pressed=true] .ds-box::after{content:'';position:absolute;left:3.5px;top:.5px;width:4px;height:8px;border:solid var(--paper,#fff);border-width:0 2px 2px 0;transform:rotate(45deg)}"
+    },
+    {
+      "name": "Quiet Link",
+      "kind": "button",
+      "description": "Underlined secondary destination with the outbound arrow",
+      "html": "<a class=\"ds-quiet\" href=\"#\">Read the serious version on LinkedIn <svg class=\"ds-arrow\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 13 13 3M6 3h7v7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"square\"/></svg></a>",
+      "css": ".ds-arrow{width:.8em;height:.8em;vertical-align:-0.05em;margin-left:.35em;transition:transform .2s cubic-bezier(.16,1,.3,1)} .ds-quiet{color:var(--ink,#0e0f11);font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);font-weight:600;text-decoration-color:var(--ink-2,#585d65);text-underline-offset:4px;text-decoration-thickness:1px} .ds-quiet:hover{text-decoration-color:var(--ink,#0e0f11);text-decoration-thickness:2px} .ds-quiet:hover .ds-arrow{transform:translate(2px,-2px)} .ds-quiet:focus-visible{outline:2px solid var(--sev,#d1242c);outline-offset:3px}"
+    },
+    {
+      "name": "Status Chip",
+      "kind": "chip",
+      "refersTo": "status-chip",
+      "description": "Red hairline chip for the live incident state",
+      "html": "<span class=\"ds-state\"><span class=\"ds-pulse\"></span>În curs</span>",
+      "css": ".ds-state{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid var(--sev,#d1242c);color:var(--sev,#d1242c);font-family:var(--mono,'Martian Mono Variable',monospace);font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;line-height:1} .ds-pulse{width:8px;height:8px;background:var(--sev,#d1242c)}"
+    },
+    {
+      "name": "Metadata Table",
+      "kind": "card",
+      "refersTo": "meta-cell",
+      "description": "Hairline field grid with mono labels, closed by the inverted action row",
+      "html": "<dl class=\"ds-meta\"><div><dt>Stare</dt><dd>Ongoing, still shipping</dd></div><div><dt>Severitate</dt><dd>SEV-2</dd></div><div><dt>Locație</dt><dd>Chișinău, Moldova</dd></div><div class=\"ds-ai\"><dt>Acțiune AI-1</dt><dd><a href=\"#\"><span>Built a robot to do the paging</span><span class=\"ds-url\">tenty.dev</span></a></dd></div></dl>",
+      "css": ".ds-meta{display:grid;grid-template-columns:repeat(3,1fr);margin:0;border-top:1px solid var(--rule-strong,#0e0f11);border-left:1px solid var(--rule,#e2e4e7);font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);color:var(--ink,#0e0f11)} .ds-meta>div{padding:14px 16px 16px;border-right:1px solid var(--rule,#e2e4e7);border-bottom:1px solid var(--rule,#e2e4e7)} .ds-meta dt{font-family:var(--mono,'Martian Mono Variable',monospace);font-size:11px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink-2,#585d65);margin-bottom:6px} .ds-meta dd{margin:0;font-size:17px;line-height:1.35} .ds-meta .ds-ai{grid-column:1/-1;padding:0;background:var(--ink,#0e0f11);color:var(--paper,#fff);border-right-color:var(--ink,#0e0f11)} .ds-meta .ds-ai dt{color:var(--paper,#fff);opacity:.72;padding:16px 20px 0;margin:0} .ds-ai a{display:flex;justify-content:space-between;align-items:baseline;gap:8px 24px;flex-wrap:wrap;padding:6px 20px 18px;color:inherit;text-decoration:none;font-size:24px;font-weight:650;letter-spacing:-.02em} .ds-url{font-family:var(--mono,'Martian Mono Variable',monospace);font-size:13px;font-weight:500;letter-spacing:0} .ds-ai a:hover .ds-url,.ds-ai a:focus-visible .ds-url{text-decoration:underline;text-underline-offset:4px} .ds-ai a:focus-visible{outline:2px solid var(--paper,#fff);outline-offset:-6px}"
+    },
+    {
+      "name": "Uptime Strip",
+      "kind": "custom",
+      "refersTo": "uptime-bar",
+      "description": "Signature year-by-year phase strip with focusable bars and mono tooltips",
+      "html": "<ol class=\"ds-up\"><li tabindex=\"0\" class=\"ds-bar pm\" data-tip=\"2006 · management\" style=\"animation-delay:0ms\"></li><li tabindex=\"0\" class=\"ds-bar pm\" data-tip=\"2007 · management\" style=\"animation-delay:28ms\"></li><li tabindex=\"0\" class=\"ds-bar pm\" data-tip=\"2008 · management\" style=\"animation-delay:56ms\"></li><li tabindex=\"0\" class=\"ds-bar \" data-tip=\"2011 · no data\" style=\"animation-delay:84ms\"></li><li tabindex=\"0\" class=\"ds-bar eng\" data-tip=\"2013 · engineering\" style=\"animation-delay:112ms\"></li><li tabindex=\"0\" class=\"ds-bar eng\" data-tip=\"2014 · engineering\" style=\"animation-delay:140ms\"></li><li tabindex=\"0\" class=\"ds-bar eng\" data-tip=\"2015 · engineering\" style=\"animation-delay:168ms\"></li><li tabindex=\"0\" class=\"ds-bar eng\" data-tip=\"2016 · engineering\" style=\"animation-delay:196ms\"></li><li tabindex=\"0\" class=\"ds-bar now\" data-tip=\"2026 · now, ongoing\" style=\"animation-delay:224ms\"></li></ol>",
+      "css": ".ds-up{display:flex;gap:3px;height:57px;margin:40px 0 0;padding:0;list-style:none} .ds-bar{flex:1;position:relative;background:var(--void,#d6d9dd);transform-origin:bottom;animation:ds-rise .7s cubic-bezier(.16,1,.3,1) backwards} .ds-bar.pm{background:var(--mgmt,#e39b00)} .ds-bar.eng{background:var(--eng,#1c9a52)} .ds-bar.now{background:var(--sev,#d1242c)} .ds-bar:hover,.ds-bar:focus-visible{filter:brightness(.82)} .ds-bar:focus-visible{outline:2px solid var(--sev,#d1242c);outline-offset:2px} .ds-bar:hover::after,.ds-bar:focus::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:0;white-space:nowrap;padding:5px 8px;background:var(--ink,#0e0f11);color:var(--paper,#fff);font-family:var(--mono,'Martian Mono Variable',monospace);font-size:11px;letter-spacing:.02em;z-index:1} @keyframes ds-rise{from{transform:scaleY(.12)}} @media (prefers-reduced-motion:reduce){.ds-bar{animation:none}}"
+    },
+    {
+      "name": "Ticket Row",
+      "kind": "custom",
+      "description": "Action-item row with mono ID and state around the ticket body",
+      "html": "<ol class=\"ds-tickets\"><li><span class=\"ds-tid\">AI-1</span><div><h3>Tenty</h3><p class=\"ds-ttag\">Agentic monitoring for your live apps</p></div><span class=\"ds-tstate\">Activ</span></li></ol>",
+      "css": ".ds-tickets{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule-strong,#0e0f11);font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);color:var(--ink,#0e0f11)} .ds-tickets>li{display:grid;grid-template-columns:56px 1fr auto;gap:16px;padding:20px 0 8px;border-bottom:1px solid var(--rule,#e2e4e7)} .ds-tid,.ds-tstate{padding-top:4px;font-family:var(--mono,'Martian Mono Variable',monospace);font-size:11px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink-2,#585d65)} .ds-tstate{color:var(--ink,#0e0f11)} .ds-tickets h3{margin:0;font-size:40px;font-weight:750;letter-spacing:-.035em;line-height:1} .ds-ttag{color:var(--ink-2,#585d65);margin:6px 0 18px}"
+    },
+    {
+      "name": "Document Bar",
+      "kind": "nav",
+      "refersTo": "docbar",
+      "description": "Sticky header with handle, mono breadcrumb and revision stamp",
+      "html": "<header class=\"ds-docbar\"><a class=\"ds-mark\" href=\"#\">wyodeb</a><span class=\"ds-crumb\">Postmortem / INC-2006 / <span class=\"ds-rev\">rev 1 · cu glume</span></span><span></span></header>",
+      "css": ".ds-docbar{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;height:56px;background:var(--paper,#fff);color:var(--ink,#0e0f11);border-bottom:1px solid var(--rule-strong,#0e0f11);font-family:var(--mono,'Martian Mono Variable',monospace);font-size:12px;letter-spacing:.02em} .ds-mark{font-family:var(--sans,'Schibsted Grotesk Variable',sans-serif);font-weight:700;font-size:13px;letter-spacing:-.02em;color:inherit;text-decoration:none} .ds-mark:focus-visible{outline:2px solid var(--sev,#d1242c);outline-offset:3px} .ds-crumb{color:var(--ink-2,#585d65)} .ds-rev{color:var(--ink,#0e0f11);animation:ds-reissue .5s steps(1) 1} @keyframes ds-reissue{0%,50%{background:var(--ink,#0e0f11);color:var(--paper,#fff)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Postmortem",
+    "overview": "The whole site is one filed incident document. White ground, black ink, hairline tables and a strict field grammar: every block reads as a field of a blameless postmortem, labelled in Romanian with an English gloss beneath. The incident ID is the loudest object on the page, set in mono at poster scale, and everything under it is dense, tabular and quiet\n\nColour is reserved for status. Red marks severity and the live ongoing state, amber marks management years, green marks engineering years, and pale grey marks years with no data. Anything outside that semantic job stays ink or paper. Depth comes from rules and inversion (a solid ink row for the primary action) with square corners throughout\n\nThe dark scheme is a deliberate carry-over from the previous site and follows the system preference. It keeps the same roles with lifted status hues so the document reads identically at night",
+    "keyCharacteristics": [
+      "A document, read top to bottom: header, metadata table, uptime strip, then numbered sections",
+      "Mono for IDs, timestamps, field labels and paths; grotesk for every sentence",
+      "Status colour only where it carries meaning",
+      "Hairline rules for structure, a heavier ink rule to open each section",
+      "Square corners, flat surfaces, one animated moment"
+    ],
+    "rules": [
+      {
+        "name": "The Status-Only Colour Rule",
+        "body": "Red, amber and green appear only to encode a state or a career phase, always paired with a text label, legend or tooltip. Decorative colour has no place in the document",
+        "section": "colors"
+      },
+      {
+        "name": "The One Inversion Rule",
+        "body": "A full ink block marks the primary action (the AI-1 row and the Open tenty.dev button). Inversion is spent on the destination and on transient tooltips only",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Is Record Rule",
+        "body": "Mono is for IDs, timestamps, field labels and paths. Sentences, headings and links are always set in the grotesk",
+        "section": "typography"
+      },
+      {
+        "name": "The Loud ID Rule",
+        "body": "The incident ID outranks the name. Nothing else on a surface is set larger",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled Paper Rule",
+        "body": "Depth is drawn with lines and inversion. Surfaces never float",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open every section with an ink rule and a Romanian field name with its English gloss in the margin",
+      "Do keep colour to the four status roles (sev, mgmt, eng, void) and pair each with a label, legend or tooltip",
+      "Do set IDs, timestamps, field names and paths in Martian Mono at 11 to 13px with tabular numerals",
+      "Do mark the single primary destination with an ink inversion",
+      "Do keep every corner at 0px and every surface flat",
+      "Do respect reduced motion by stopping the bar rise and the reissue flash"
+    ],
+    "donts": [
+      "Don't add shadows, rounded corners or floating cards",
+      "Don't introduce a new hue for decoration or branding",
+      "Don't set sentences or headings in mono",
+      "Don't animate anything beyond the uptime rise, the revision reissue and the arrow nudge",
+      "Don't set anything larger than the incident ID"
+    ]
+  }
+}

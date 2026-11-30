@@ -1,6 +1,6 @@
 import { createRoot, hydrateRoot } from "react-dom/client";
-import "@fontsource-variable/fraunces";
-import "@fontsource-variable/jetbrains-mono";
+import "@fontsource-variable/schibsted-grotesk";
+import "@fontsource-variable/martian-mono";
 import "./styles.css";
 import App from "./App";
 

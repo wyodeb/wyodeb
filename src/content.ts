@@ -17,7 +17,7 @@ export const hero: Line = {
 };
 
 export const seenCode: Line = {
-  joke: "I've watched PHP talk to SOAP while both pretended it was fine. I've been the only developer of a currency exchange, which made me its QA team, its ops team and the person who answered the phone. I've pushed ten thousand payments a day through gateways and lost a little sleep over each one. I've automated crypto wallets, digitized a hundred thousand state records, taught OCR to read construction paperwork, and upgraded a large Rails monolith with zero downtime. Nobody noticed, which in this trade is the highest compliment you can get.",
+  joke: "I've watched PHP talk to SOAP while both pretended it was fine. I've been the only developer of a currency exchange, which made me its QA team, its ops team and the person who answered the phone. I've pushed ten thousand payments a day through gateways and lost a little sleep over each one. I've automated crypto wallets, digitized a hundred thousand state records, taught OCR to read construction paperwork, and upgraded a large Rails monolith with zero downtime. Nobody noticed, which in this trade is the highest compliment you can get",
   serious:
     "Payment gateways handling 10,000+ daily transactions. A real-time currency exchange built end to end as sole developer. Crypto wallet automation for 50,000+ users. Document systems for state institutions (100k+ records). OCR pipelines processing 1,500+ documents a day. A zero-downtime modernization of a large Rails platform",
 };
@@ -90,4 +90,22 @@ export const robotNote: Line = {
 export const footer: Line = {
   joke: "Built with React, which is a lot of framework for one page. I'm an architect, and over-engineering is how we say hello",
   serious: "Built with React and Vite",
+};
+
+// Postmortem frame. Section names are Romanian with an English gloss
+export const doc = {
+  status: { joke: "Ongoing, still shipping", serious: "Active" } as Line,
+  severity: { joke: "SEV-2, emotionally attached to Rails", serious: "Senior, 15+ years" } as Line,
+  role: { joke: "Draws the boxes, builds the insides", serious: "Software Architect · Senior Software Engineer" } as Line,
+  action: { joke: "Built a robot to do the paging", serious: "Tenty, agentic monitoring for your live apps" } as Line,
+  version: { joke: "cu glume · with jokes", serious: "oficială · formal" } as Line,
+  impact: { joke: "Yes, I have seen code", serious: "Experience" } as Line,
+  factors: { joke: "Things that made it better, measurably", serious: "Selected results" } as Line,
+  timeline: { joke: "How we got here", serious: "Career" } as Line,
+  engineering: {
+    joke: "Stopped managing projects and started building them. Nobody filed a complaint",
+    serious: "Moved from project management into software engineering",
+  } as Line,
+  actions: { joke: "What I do now, on purpose", serious: "Currently" } as Line,
+  escalation: { joke: "Talk to a human (me)", serious: "Contact" } as Line,
 };
